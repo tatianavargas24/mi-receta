@@ -32,3 +32,8 @@ parte de disfrutar una buena receta.
 
 ---
 *Preparado con dedicación y mucho cariño.*
+---
+## ❤️ Recomendación especial
+
+Disfrutar la preparación y compartirla con las personas que queremos
+hace que cada receta sea aún más especial.
