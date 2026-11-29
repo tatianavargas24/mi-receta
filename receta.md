@@ -32,3 +32,8 @@ parte de disfrutar una buena receta.
 
 ---
 *Preparado con dedicación y mucho cariño.*
+----
+## 💡 Mi toque personal
+
+Esta receta representa una preparación especial para mí porque
+me permite compartir algo hecho con dedicación y cariño.
