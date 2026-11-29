@@ -37,3 +37,5 @@ parte de disfrutar una buena receta.
 
 Disfrutar la preparación y compartirla con las personas que queremos
 hace que cada receta sea aún más especial.
+----
+✨ Nueva recomendación: servir la receta bien caliente para disfrutar mejor su sabor.
